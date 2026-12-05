@@ -36,7 +36,6 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 * Networking and cybersecurity courses on Cisco Networking Academy (in progress)
 * Growing toward AI and applied data science
 * Building BridgePay with collaborators
-* Building Vaultra, a private file storage app (FastAPI + Next.js + Backblaze B2)
 
 ---
 
@@ -57,8 +56,8 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 **[FootballDNA](https://footballdna-frontend.vercel.app)** ([frontend](https://github.com/abednegoingplaces/footballdna-frontend) · [backend](https://github.com/abednegoingplaces/footballdna-backend)) — Club football fan profiles, score predictions and leaderboards across Europe's top leagues. Grew out of WorldCupDNA, my World Cup 2026 prediction platform.
 `Next.js` `FastAPI` `PostgreSQL` `Vercel` `Render`
 
-**[Vaultra](https://github.com/abednegoingplaces/vaultra-backend)** *(in progress)* — API for multi-user private file storage: JWT auth, and uploads that go straight from the browser to Backblaze B2 through presigned URLs, so the server never handles file bytes. Next.js frontend coming next.
-`FastAPI` `PostgreSQL` `Neon` `Backblaze B2`
+**[Vaultra](https://vaultra-frontend.vercel.app)** ([frontend](https://github.com/abednegoingplaces/vaultra-frontend) · [backend](https://github.com/abednegoingplaces/vaultra-backend)) — Private file storage: sign in, upload files straight from the browser to Backblaze B2 through presigned URLs (the server never handles file bytes), and see them sorted into photos, videos and documents. Rate-limited auth, database migrations and 19 automated tests.
+`Next.js` `FastAPI` `PostgreSQL` `Neon` `Backblaze B2` `Vercel` `Render`
 
 ---
 
