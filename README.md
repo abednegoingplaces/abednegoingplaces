@@ -152,7 +152,7 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abeddy-ndimu-584b49409)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abednego-ndimu-584b49409)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-1A1612?style=flat-square&logo=vercel&logoColor=white)](https://abednego-portfolio-five.vercel.app/)
 [![Fiverr](https://img.shields.io/badge/-Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/abednegoingplac)
 [![X](https://img.shields.io/badge/-@_abeddy-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/_abeddy)
