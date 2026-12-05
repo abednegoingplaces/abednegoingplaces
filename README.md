@@ -62,8 +62,8 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 **[Animalia Vocalization](https://animalia-vocalization.vercel.app)** ([repo](https://github.com/abednegoingplaces/Animalia-vocalization)) — Real-time audio analysis platform: live waveforms and spectrograms via the Web Audio API, pitch detection through autocorrelation.
 `Web Audio API` `JavaScript`
 
-**Vaultra** ([frontend](https://github.com/abednegoingplaces/vaultra-frontend) · [backend](https://github.com/abednegoingplaces/vaultra-backend)) — Multi-user private file storage: JWT auth, a categorized file dashboard, and direct uploads to object storage via presigned URLs.
-`FastAPI` `Next.js` `PostgreSQL` `Backblaze B2`
+**[Vaultra](https://github.com/abednegoingplaces/vaultra-backend)** *(in progress)* — API for multi-user private file storage: JWT auth, and uploads that go straight from the browser to Backblaze B2 through presigned URLs, so the server never handles file bytes. Next.js frontend coming next.
+`FastAPI` `PostgreSQL` `Neon` `Backblaze B2`
 
 ---
 
