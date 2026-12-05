@@ -57,12 +57,6 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 **[FootballDNA](https://footballdna-frontend.vercel.app)** ([frontend](https://github.com/abednegoingplaces/footballdna-frontend) · [backend](https://github.com/abednegoingplaces/footballdna-backend)) — Club football fan profiles, score predictions and leaderboards across Europe's top leagues. Grew out of WorldCupDNA, my World Cup 2026 prediction platform.
 `Next.js` `FastAPI` `PostgreSQL` `Vercel` `Render`
 
-**[Canvaly Studio](https://canvalystudio.vercel.app)** ([repo](https://github.com/abednegoingplaces/Canvaly-Studio)) — Sleek, minimalist browser-based canvas editor. Single-file, no-build-step design.
-`HTML` `Canvas API` `JavaScript`
-
-**[Animalia Vocalization](https://animalia-vocalization.vercel.app)** ([repo](https://github.com/abednegoingplaces/Animalia-vocalization)) — Real-time audio analysis platform: live waveforms and spectrograms via the Web Audio API, pitch detection through autocorrelation.
-`Web Audio API` `JavaScript`
-
 **[Vaultra](https://github.com/abednegoingplaces/vaultra-backend)** *(in progress)* — API for multi-user private file storage: JWT auth, and uploads that go straight from the browser to Backblaze B2 through presigned URLs, so the server never handles file bytes. Next.js frontend coming next.
 `FastAPI` `PostgreSQL` `Neon` `Backblaze B2`
 
