@@ -36,6 +36,7 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 * Networking and cybersecurity courses on Cisco Networking Academy (in progress)
 * Growing toward AI and applied data science
 * Building BridgePay with collaborators
+* Building Vaultra, a private file storage app (FastAPI + Next.js + Backblaze B2)
 
 ---
 
