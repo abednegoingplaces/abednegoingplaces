@@ -47,23 +47,23 @@ I currently take on freelance work on **Upwork** and **Fiverr**, building full-s
 **[Secure Login System](https://github.com/abednegoingplaces/php-secure-login)** — Login, registration and role-based dashboard in plain PHP and in Laravel: hashed passwords, CSRF tokens, session-fixation and brute-force protection.
 `PHP` `Laravel` `MySQL`
 
-**[Abeddy's AI Assistant](https://github.com/abednegoingplaces/abeddys-ai-assistant)** — Personal WhatsApp & Instagram auto-reply bot with a rules-first escalation pattern before falling back to an LLM.
-`Node.js` `TypeScript` `Prisma` `PostgreSQL` `Redis` `Railway`
+**[Neo AI Assistant](https://github.com/abednegoingplaces/Neo-AI-Assistant)** — Personal WhatsApp & Instagram auto-reply bot. A safety gate and keyword rules run first; only then does an LLM reply. Understands photos, voice notes and stickers, and hands anything sensitive back to me.
+`Node.js` `TypeScript` `Prisma` `PostgreSQL` `Gemini` `Claude`
 
 **[BridgePay](https://github.com/Mark-Musyoka/BridgePay-Frontend)** -- Payments platform with wallets, transfers, and M-Pesa and Stripe deposits and payouts. I built most of the backend and frontend, together with collaborators [Mark Musyoka](https://github.com/Mark-Musyoka) and [Frankline Tumaini](https://github.com/Antony-debug-jpg).
 `FastAPI` `Next.js` `PostgreSQL` `Redis` `Stripe`
 
-**[WorldCupDNA](https://worldcupdna-frontend.vercel.app)** — Fan Identity & Prediction Platform built for FIFA World Cup 2026. Next.js frontend, FastAPI backend, tracking all 104 matches.
+**[FootballDNA](https://footballdna-frontend.vercel.app)** ([frontend](https://github.com/abednegoingplaces/footballdna-frontend) · [backend](https://github.com/abednegoingplaces/footballdna-backend)) — Club football fan profiles, score predictions and leaderboards across Europe's top leagues. Grew out of WorldCupDNA, my World Cup 2026 prediction platform.
 `Next.js` `FastAPI` `PostgreSQL` `Vercel` `Render`
 
-**[Canvaly Studio](https://canvalystudio.vercel.app)** — Sleek, minimalist browser-based canvas editor. Single-file, no-build-step design.
+**[Canvaly Studio](https://canvalystudio.vercel.app)** ([repo](https://github.com/abednegoingplaces/Canvaly-Studio)) — Sleek, minimalist browser-based canvas editor. Single-file, no-build-step design.
 `HTML` `Canvas API` `JavaScript`
 
-**[Animalia Vocalization](https://animalia-vocalization.vercel.app)** — Real-time audio analysis platform: live waveforms and spectrograms via the Web Audio API, pitch detection through autocorrelation.
+**[Animalia Vocalization](https://animalia-vocalization.vercel.app)** ([repo](https://github.com/abednegoingplaces/Animalia-vocalization)) — Real-time audio analysis platform: live waveforms and spectrograms via the Web Audio API, pitch detection through autocorrelation.
 `Web Audio API` `JavaScript`
 
-**Vaultra** — FastAPI backend for a multi-user private file storage system: JWT auth, Backblaze B2 via presigned URLs, Neon Postgres.
-`FastAPI` `PostgreSQL` `Backblaze B2`
+**Vaultra** ([frontend](https://github.com/abednegoingplaces/vaultra-frontend) · [backend](https://github.com/abednegoingplaces/vaultra-backend)) — Multi-user private file storage: JWT auth, a categorized file dashboard, and direct uploads to object storage via presigned URLs.
+`FastAPI` `Next.js` `PostgreSQL` `Backblaze B2`
 
 ---
 
